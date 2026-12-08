@@ -94,6 +94,12 @@ function App() {
           />
         ))}
       </div>
+
+      <footer className="chan-trang">
+        <p>
+          <strong>Sinh viên thực hiện:</strong> Lê Minh Trí — <strong>STT:</strong> 32
+        </p>
+      </footer>
     </main>
   );
 }
